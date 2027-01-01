@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#101613" />
+    <meta name="description" content="La comunidad de Haxball de Argentina. Encontrá partidos, armá equipo y subí en el ranking." />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <title>HAXARG — Haxball Argentina</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#inicio" aria-label="HAXARG inicio">
+          <span class="brand-mark">H<span>.</span></span>
+          <span class="brand-name">HAX<span>ARG</span></span>
+        </a>
+        <div class="header-actions">
+          <span class="online"><i></i> 248 online</span>
+          <button class="icon-button notification-button" aria-label="Notificaciones">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+            <b></b>
+          </button>
+          <button class="avatar" aria-label="Abrir perfil">F</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" id="inicio">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="flag">🇦🇷</span> EL POTRERO DIGITAL</div>
+            <h1>La pelota<br />no para<span>.</span></h1>
+            <p>Encontrá tu próximo partido.<br class="desktop-break" /> Jugá con la comunidad.</p>
+            <button class="primary-button" data-action="find-match">
+              Encontrar partido <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+          <div class="hero-ball" aria-hidden="true">
+            <div class="ball-glow"></div><div class="ball">⬡</div>
+            <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+            <span class="hero-tag">3v3 · ARG</span>
+          </div>
+          <div class="hero-stats">
+            <div><strong>248</strong><span>jugando ahora</span></div>
+            <div><strong>36</strong><span>salas abiertas</span></div>
+            <div><strong>#1</strong><span>comunidad argentina</span></div>
+          </div>
+        </section>
+
+        <section class="content-section matches-section" id="partidos">
+          <div class="section-heading">
+            <div>
+              <div class="eyebrow">ELIGÍ TU CANCHA</div>
+              <h2>Partidos <span>en vivo</span></h2>
+            </div>
+            <button class="text-button" data-action="all-matches">Ver todos <span>→</span></button>
+          </div>
+          <div class="filters" role="group" aria-label="Filtrar partidos">
+            <button class="filter-chip active" data-filter="Todos">Todos <span>12</span></button>
+            <button class="filter-chip" data-filter="3v3">3v3</button>
+            <button class="filter-chip" data-filter="4v4">4v4</button>
+            <button class="filter-chip" data-filter="Principiantes">Principiantes</button>
+          </div>
+          <div class="match-list" id="match-list"></div>
+        </section>
+
+        <section class="promo-card">
+          <div class="promo-icon">⚽</div>
+          <div><span class="eyebrow">TU EQUIPO, TUS REGLAS</span><h3>¿Armamos un partido?</h3><p>Creá una sala y convocá a la comunidad.</p></div>
+          <button class="round-button" data-action="create-room" aria-label="Crear sala">+</button>
+        </section>
+
+        <section class="content-section leaderboard" id="ranking">
+          <div class="section-heading">
+            <div><div class="eyebrow">LOS QUE LA ROMPEN</div><h2>Top jugadores</h2></div>
+            <button class="text-button" data-action="ranking">Ranking <span>→</span></button>
+          </div>
+          <div class="player-list">
+            <div class="player-row"><span class="place gold">01</span><span class="player-face face-blue">T</span><span class="player-info"><b>tomi10</b><small>Buenos Aires · Delantero</small></span><span class="player-score">2.840 <small>pts</small></span></div>
+            <div class="player-row"><span class="place silver">02</span><span class="player-face face-white">L</span><span class="player-info"><b>LaPulga</b><small>Rosario · Mediocampista</small></span><span class="player-score">2.710 <small>pts</small></span></div>
+            <div class="player-row"><span class="place bronze">03</span><span class="player-face face-sky">M</span><span class="player-info"><b>matu.ar</b><small>Córdoba · Arquero</small></span><span class="player-score">2.585 <small>pts</small></span></div>
+          </div>
+        </section>
+
+        <section class="community-strip">
+          <span class="community-symbol">✳</span>
+          <div><b>Hecho por y para la comunidad</b><p>El potrero argentino, en tu bolsillo.</p></div>
+          <span class="community-flag">🇦🇷</span>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Navegación principal">
+        <a class="nav-item selected" href="#inicio" data-nav="inicio"><span>⌂</span>Inicio</a>
+        <a class="nav-item" href="#partidos" data-nav="partidos"><span>◉</span>Partidos</a>
+        <a class="nav-item" href="#ranking" data-nav="ranking"><span>♜</span>Ranking</a>
+        <a class="nav-item" href="#perfil" data-nav="perfil"><span>◯</span>Perfil</a>
+      </nav>
+    </div>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>
